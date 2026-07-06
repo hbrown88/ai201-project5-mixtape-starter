@@ -29,3 +29,6 @@ build/
 # Editor
 .vscode/
 .idea/
+
+# Local notes
+BUG_REPORT.md
